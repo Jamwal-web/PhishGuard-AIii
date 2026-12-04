@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+ml-service/artifacts/*.joblib
+ml-service/artifacts/*.json
+ml-service/data/urls.csv
+.DS_Store
